@@ -6,14 +6,18 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 |---	|---	|---	|---	|
 | [2270](https://store.steampowered.com/app/2270/) | Wolfenstein 3D | Platinum | Fedora 29 -- dreamer_
 | [2280](https://store.steampowered.com/app/2280/) | Ultimate Doom | Platinum | Fedora 30 -- dreamer_
+| [2290](https://store.steampowered.com/app/2290/) | Final Doom | Platinum  | Tested on Fedora 30 -- dreamer_
 | [7650](https://store.steampowered.com/app/7650/) | X-COM: Terror From the Deep | Platinum | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | Slow down scrolling speed in settings on tactical map -- dreamer_
+| [9160](https://store.steampowered.com/app/9160/) | Master Levels for Doom II | Platinum | Fedora 30 -- dreamer_
 | [9180](https://store.steampowered.com/app/9180/) | Commander Keen | Platinum | Every game seemed to work perfect, Fedora 29 -- dreamer_
 | [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Gold | Dosbox crashes when playing 5th level, Fedora 29 -- dreamer_
 | [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Gold | Dosbox crashes when playing 5th level, Fedora 30 -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Gold | Lock mouse with ctrl-F10 in window mode -- dreamer_
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Garbage | Vanilla dosbox does not support GLide -- dreamer_
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | **(Free to play)** Tested on Fedora 29 -- dreamer_
+| [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | Tested on Fedora 30 -- dreamer_
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
 | [733760](https://store.steampowered.com/app/733760/) | Megarace 2 | Gold | Racing with mouse works ok, racing with keyboard triggers a bug in dosbox after few seconds -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | **(Free to play)** -- dreamer_
+
