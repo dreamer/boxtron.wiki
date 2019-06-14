@@ -12,8 +12,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [9160](https://store.steampowered.com/app/9160/) | Master Levels for Doom II | Platinum | Fedora 30 -- dreamer_
 | [9180](https://store.steampowered.com/app/9180/) | Commander Keen | Platinum | Every game seemed to work perfect, Fedora 29 -- dreamer_
-| [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Gold | Dosbox crashes when playing 5th level, Fedora 29 -- dreamer_
-| [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Gold | Dosbox crashes when playing 5th level, Fedora 30 -- dreamer_
+| [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Platinum | With MIDI turned on and soundfont "Timbres of Heaven" dosbox crashes when playing 5th level (when using elevator); just use different font, Fedora 30 -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Gold | Lock mouse with ctrl-F10 in window mode -- dreamer_
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Garbage | Vanilla dosbox does not support GLide -- dreamer_
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | **(Free to play)** Tested on Fedora 29 -- dreamer_
