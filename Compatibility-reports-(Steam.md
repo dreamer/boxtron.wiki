@@ -1,0 +1,1 @@
+Redirect to: https://github.com/dreamer/steam-dos/wiki/Compatibility-reports-(Steam)
