@@ -9,6 +9,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [2290](https://store.steampowered.com/app/2290/) | Final Doom | Platinum  | Fedora 30 -- dreamer_
 | [2300](https://store.steampowered.com/app/2300/) | Doom II | Platinum  | Fedora 30 -- dreamer_
 | [7650](https://store.steampowered.com/app/7650/) | X-COM: Terror From the Deep | Platinum | Slow down scrolling speed in settings on tactical map -- dreamer_
+| [7660](https://store.steampowered.com/app/7660/) | X-COM: Apocalypse | Platinum | Tested on Fedora 29 -- dreamer_
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [9160](https://store.steampowered.com/app/9160/) | Master Levels for Doom II | Platinum | Fedora 30 -- dreamer_
 | [9180](https://store.steampowered.com/app/9180/) | Commander Keen | Platinum | Every game seemed to work perfect, Fedora 29 -- dreamer_
