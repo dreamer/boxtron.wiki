@@ -18,7 +18,23 @@ Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
 #### dosbox.scaler
 
+#### dosbox.cmd
+
+Change the command, that you use to run DOSBox. For example:
+
+To run DOSBox, that you compiled yourself:
+
+    cmd = ~/path_to_dosbox/src/dosbox
+
+To run [DOSBox-X](http://dosbox-x.com/) fork installed from [snap store](https://snapcraft.io/dosbox-x):
+
+    cmd = snap run dosbox-x
+
+You can override value for specific game with [`SDOS_DOSBOX_CMD`](Configuration#environment-and-configuration-variables). Defaults to: `dosbox`
+
 #### dosbox.bin
+
+Old name for `dosbox.cmd`, used in steam-dos 0.3.3 and older.
 
 ## DOSBox configuration
 
@@ -30,13 +46,10 @@ Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
 | Name                  | Values       | Description
 |:---                   |:---          |:---
+| `SDOS_DOSBOX_CMD`     | command      | Use this command to run the game. Overrides value in `dosbox.cmd` setting.
 | `SDOS_NO_MIDI`        | `0` or `1`   | Set `1` to turn off software MIDI synthesiser.
 | `SDOS_NO_MIDI_PRESET` | `0` or `1`   | Set `1` to prevent patching of game files.
 | `SDOS_RUN_EXE`        | path&nbsp;to&nbsp;file | Set path to executable file to be launched instead of Steam-selected one.<br> Example: `SDOS_RUN_EXE="GAME/SETUP.EXE" %command%`
 | `SDOS_SCREEN`         | number       | Set to the number of the screen, that you want the game to use. Use `xrandr --listmonitors` to learn what numbers you can use. Defaults to `0`, which is your primary display. 
 | `SDOS_SIERRA_GAME`    | number       | Set to the number of the game in Sierra Launcher, that you want to start. Check `SierraLauncher.ini` file in the game's installation dir to learn which number corresponds to which game. Defaults to `1`. 
-
-
-
-
 
