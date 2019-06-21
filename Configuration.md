@@ -6,7 +6,7 @@ Set this value to `true` if you want steam-dos to re-create DOSBox user configur
 
 #### midi.enable
 
-This option is used to control the start of software MIDI synthesiser for all games. You can override value for specific game with [`SDOS_NO_MIDI`](environment-and-configuration-variables). Defaults to: `true`
+This option is used to control the start of software MIDI synthesiser for all games. You can override value for specific game with [`SDOS_NO_MIDI`](Configuration#environment-and-configuration-variables). Defaults to: `true`
 
 #### midi.soundfont
 
