@@ -16,6 +16,9 @@ Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
 #### dosbox.fullscreenmode
 
+- `screen <num>`, where `<num>` is the number of the display you want to use. Run `$ xrandr --listmonitors` to learn what numbers you can use. You can override value for specific game with [`SDOS_SCREEN`](Configuration#environment-and-configuration-variables). Defaults to `screen 0`, which is your primary display.
+- `desktop` The whole desktop area will be used (all displays) with the game centred, the native resolution of your displays will be preserved. This is a fallback value in case screen detection won't work.
+
 #### dosbox.scaler
 
 #### dosbox.cmd
@@ -50,6 +53,6 @@ Old name for `dosbox.cmd`, used in steam-dos 0.3.3 and older.
 | `SDOS_NO_MIDI`        | `0` or `1`   | Set `1` to turn off software MIDI synthesiser.
 | `SDOS_NO_MIDI_PRESET` | `0` or `1`   | Set `1` to prevent patching of game files.
 | `SDOS_RUN_EXE`        | path&nbsp;to&nbsp;file | Set path to executable file to be launched instead of Steam-selected one.<br> Example: `SDOS_RUN_EXE="GAME/SETUP.EXE" %command%`
-| `SDOS_SCREEN`         | number       | Set to the number of the screen, that you want the game to use. Use `xrandr --listmonitors` to learn what numbers you can use. Defaults to `0`, which is your primary display. 
+| `SDOS_SCREEN`         | number       | Set to the number of the screen, that you want the game to use. 
 | `SDOS_SIERRA_GAME`    | number       | Set to the number of the game in Sierra Launcher, that you want to start. Check `SierraLauncher.ini` file in the game's installation dir to learn which number corresponds to which game. Defaults to `1`. 
 
