@@ -21,6 +21,10 @@ Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
 #### dosbox.scaler
 
+Pick the default scaler, that you want to use for all games. You can override selection per-game by changing option `render.scaler` in [user .conf file](Configuration#user-conf-file) in game's installation dir. You can see full list of available options with visualisation on [DOSBox wiki](https://www.dosbox.com/wiki/Scaler).
+
+Defaults to: `normal3x`
+
 #### dosbox.cmd
 
 Change the command, that you use to run DOSBox. For example:
