@@ -1,5 +1,9 @@
 ## Global configuration file
 
+Settings for steam-dos can be found in `~/.config/steam-dos.conf` (or wherever `XDG_CONFIG_HOME` points to). Most of the settings from that file can be overridden using [environment variables](Configuration#environment-and-configuration-variables).
+
+If you want to edit DOSBox configuration for a specific game instead, you can edit [user configuration file](Configuration#user-conf-file) in game's installation directory.
+
 #### confgen.force
 
 Set this value to `true` if you want steam-dos to re-create DOSBox user configuration on every run. This option is useful mostly for development purposes. Defaults to: `false`
@@ -21,7 +25,7 @@ Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
 #### dosbox.scaler
 
-Pick the default scaler, that you want to use for all games. You can override selection per-game by changing option `render.scaler` in [user .conf file](Configuration#user-conf-file) in game's installation dir. You can see full list of available options with visualisation on [DOSBox wiki](https://www.dosbox.com/wiki/Scaler).
+Pick the default scaler, that you want to use for all games. You can override selection per-game by changing option `render.scaler` in [user .conf file](Configuration#user-conf-file) in game's installation dir. You can see the full list of available options with visualisation on [DOSBox wiki](https://www.dosbox.com/wiki/Scaler).
 
 Defaults to: `normal3x`
 
