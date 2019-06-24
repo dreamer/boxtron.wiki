@@ -1,6 +1,6 @@
 ## Global configuration file
 
-Settings for steam-dos can be found in `~/.config/steam-dos.conf` (or wherever `XDG_CONFIG_HOME` points to). Most of the settings from that file can be overridden using [environment variables](Configuration#environment-and-configuration-variables).
+Settings for steam-dos can be found in `~/.config/steam-dos.conf` (or wherever [`XDG_CONFIG_HOME`](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html) points to). Most of the settings from that file can be overridden using [environment variables](Configuration#environment-and-configuration-variables).
 
 If you want to edit DOSBox configuration for a specific game instead, you can edit [user configuration file](Configuration#user-conf-file) in game's installation directory.
 
