@@ -55,6 +55,8 @@ Old name for `dosbox.cmd`, used in steam-dos 0.3.3 and older.
 
 ## Environment and configuration variables
 
+These variables can be set in Steam client. For example, to disable MIDI, select your game in Steam Library, select *Properties&nbsp;→&nbsp;Set&nbsp;Launch&nbsp;Options…* and set: `SDOS_NO_MIDI=1 %command%`.
+
 | Name                  | Values       | Description
 |:---                   |:---          |:---
 | `SDOS_DOSBOX_CMD`     | command      | Use this command to run the game. Overrides value in `dosbox.cmd` setting.
