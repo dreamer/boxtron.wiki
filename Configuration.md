@@ -49,9 +49,25 @@ Old name for `dosbox.cmd`, used in steam-dos 0.3.3 and older.
 
 ## DOSBox configuration
 
+DOSBox configuration files are incompatible between different operating systems. steam-dos interprets Windows-specific .conf files supplied by the game publisher and translates them to Linux-specific files. It also improves them by introducing runtime-specific values, environment variables and game tweaks to work around some DOSBox and game limitations.
+
+To accomplish this, configuration is split into two files: automatic file (generated anew with every start of the game) and user file (generated on the first run only).
+
+Configuration files are generated in the current working directory - for Steam games this is usually (but not always)  game's top-level installation directory.
+
+Global DOSBox configuration files (stored e.g. in `~/.dosbox`) do *NOT* affect any game started through steam-dos.
+
 #### Automatic .conf file
 
+These files are named `steam_dos_auto.conf` and reflect [steam-dos user settings](Configuration/#global-configuration-file) and runtime state of the machine when the game is starting.
+
+Values in this file can be overriden by editing user .conf file:
+
 #### User .conf file
+
+These files are named `steam_dos_<appid>_<hash>.conf`, user can override any DOSBox configuration value here (but take note, that future DOSBox versions might use incompatible configuration values).
+
+Games that provide more than one launcher option through the Steam launcher will generate several user conf files, each with different value of `<hash>`.
 
 ## Environment and configuration variables
 
