@@ -18,6 +18,12 @@ The filename of a soundfont file used by software MIDI synthesiser. steam-dos wi
 
 Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
+#### midi.synthesiser
+
+Select preferred software synthesiser here. Can be either `timidity` or `fluidsynth` (you need to install it separately; if missing, steam-dos will fall-back to using Timidity).
+
+Defaults to: `timidity`
+
 #### dosbox.fullscreenmode
 
 - `screen <num>`, where `<num>` is the number of the display you want to use. Run `$ xrandr --listmonitors` to learn what numbers you can use. You can override value for specific game with [`SDOS_SCREEN`](Configuration#environment-and-configuration-variables). Defaults to `screen 0`, which is your primary display.
@@ -31,7 +37,7 @@ Defaults to: `normal3x`
 
 #### dosbox.cmd
 
-Change the command, that you use to run DOSBox. For example:
+Change the command that you use to run DOSBox. For example:
 
 To run DOSBox, that you compiled yourself:
 
@@ -49,13 +55,13 @@ Old name for `dosbox.cmd`, used in steam-dos 0.3.3 and older.
 
 ## DOSBox configuration
 
-DOSBox configuration files are incompatible between different operating systems. steam-dos interprets Windows-specific .conf files supplied by the game publisher and translates them to Linux-specific files. It also improves them by introducing runtime-specific values, environment variables and game tweaks to work around some DOSBox and game limitations.
+DOSBox configuration files are incompatible between different operating systems. steam-dos interprets Windows-specific .conf files supplied by the game publisher and translates them for Linux compatibility. It also improves them by introducing runtime-specific values, environment variables and game tweaks to work around some DOSBox and game limitations.
 
-To accomplish this, configuration is split into two files: automatic file (generated anew with every start of the game) and user file (generated on the first run only).
+To accomplish this, a configuration is split into two files: automatic conf file (generated anew with every start of the game) and user conf file (created on the first run only).
 
-Configuration files are generated in the current working directory - for Steam games this is usually (but not always)  game's top-level installation directory.
+Configuration files are generated in the current working directory - for Steam games, this is usually (but not always)  game's top-level installation directory.
 
-Global DOSBox configuration files (stored e.g. in `~/.dosbox`) do *NOT* affect any game started through steam-dos.
+Global DOSBox configuration files (stored, e.g. in `~/.dosbox`) do *NOT* affect any game started through steam-dos.
 
 #### Automatic .conf file
 
@@ -67,7 +73,7 @@ Values in this file can be overriden by editing user .conf file:
 
 These files are named `steam_dos_<appid>_<hash>.conf`, user can override any DOSBox configuration value here (but take note, that future DOSBox versions might use incompatible configuration values).
 
-Games that provide more than one launcher option through the Steam launcher will generate several user conf files, each with different value of `<hash>`.
+Games that provide more than one launcher option through the Steam launcher will generate several user conf files, each with a different value of `<hash>`.
 
 ## Environment and configuration variables
 
