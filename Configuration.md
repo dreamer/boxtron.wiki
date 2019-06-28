@@ -20,7 +20,7 @@ Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
 #### midi.synthesiser
 
-Select preferred software synthesiser here. Can be either `timidity` or `fluidsynth` (you need to install it separately; if missing, steam-dos will fall-back to using Timidity).
+Select the preferred software synthesiser. Can be either `timidity` or `fluidsynth` (you need to install it separately; if missing, steam-dos will fall-back to using Timidity).
 
 Defaults to: `timidity`
 
@@ -32,6 +32,8 @@ Defaults to: `timidity`
 #### dosbox.scaler
 
 Pick the default scaler, that you want to use for all games. You can override selection per-game by changing option `render.scaler` in [user .conf file](Configuration#user-conf-file) in game's installation dir. You can see the full list of available options with visualisation on [DOSBox wiki](https://www.dosbox.com/wiki/Scaler).
+
+By default, DOSBox scalers do **not** work for games using resolution 640x480 or higher. You can force it anyway by adding `forced` after the scaler name, e.g. `rgb3x forced`.
 
 Defaults to: `normal3x`
 
