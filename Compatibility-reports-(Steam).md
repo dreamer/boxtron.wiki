@@ -19,6 +19,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Gold | 0.74-2 | Lock mouse with ctrl-F10 in window mode -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-2 | Vanilla dosbox does not support GLide; steam-dos 0.3.2 starts the game in software rendering mode -- dreamer_
+| [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-3 | Approximately 20FPS in areas, choppy performance overall. -- MicrosoftTakeover
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | 0.74-2 | **(Free to play)** Tested on Fedora 29 -- dreamer_
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | 0.74-2 | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
