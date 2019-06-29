@@ -22,6 +22,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-3 | Approximately 20FPS in areas, choppy performance overall. -- MicrosoftTakeover
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | 0.74-2 | **(Free to play)** Tested on Fedora 29 -- dreamer_
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
+| [327400](https://store.steampowered.com/app/327400/) | Sid Meier's Colonization (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | 0.74-2 | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
 | [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Gold | 0.74-3 | Increase CPU Cycles with CTRL-F12 -- MicrosoftTakeover
 | [410700](https://steamdb.info/app/410700/) | System Shock: Classic | Platinum | 0.74-2 | Included with [SS:Enhanced Edition](https://store.steampowered.com/app/410710/System_Shock_Enhanced_Edition/); works perfect on Fedora 29 -- dreamer_
