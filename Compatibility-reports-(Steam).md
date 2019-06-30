@@ -24,9 +24,10 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
 | [327400](https://store.steampowered.com/app/327400/) | Sid Meier's Colonization (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [329650](https://store.steampowered.com/app/329650/) | NAM | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [358190](https://store.steampowered.com/app/358190/) | Blake Stone: Aliens of Gold | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358380](https://store.steampowered.com/app/358380/) | Wacky Wheels | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | 0.74-2 | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
-| [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Gold | 0.74-3 | Increase CPU Cycles with CTRL-F12 -- MicrosoftTakeover
+| [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [374080](https://store.steampowered.com/app/374080/) | Falcon | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [410700](https://steamdb.info/app/410700/) | System Shock: Classic | Platinum | 0.74-2 | Included with [SS:Enhanced Edition](https://store.steampowered.com/app/410710/System_Shock_Enhanced_Edition/); works perfect on Fedora 29 -- dreamer_
 | [501990](https://steamdb.info/app/501990/) | Phantasmagoria | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
