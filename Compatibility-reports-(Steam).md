@@ -27,6 +27,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358380](https://store.steampowered.com/app/358380/) | Wacky Wheels | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | 0.74-2 | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
 | [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Gold | 0.74-3 | Increase CPU Cycles with CTRL-F12 -- MicrosoftTakeover
+| [374080](https://store.steampowered.com/app/374080/) | Falcon | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [410700](https://steamdb.info/app/410700/) | System Shock: Classic | Platinum | 0.74-2 | Included with [SS:Enhanced Edition](https://store.steampowered.com/app/410710/System_Shock_Enhanced_Edition/); works perfect on Fedora 29 -- dreamer_
 | [501990](https://steamdb.info/app/501990/) | Phantasmagoria | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [733760](https://store.steampowered.com/app/733760/) | Megarace 2 | Gold | 0.74-2 | Racing with mouse works ok, racing with keyboard triggers a bug in dosbox after few seconds -- dreamer_
