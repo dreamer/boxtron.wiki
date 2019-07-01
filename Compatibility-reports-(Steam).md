@@ -29,6 +29,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | 0.74-2 | **(Free to play)** Tested on Fedora 29 -- dreamer_
 | [270750](https://store.steampowered.com/app/270750/) | Realms of Arkania 2 - Star Trail Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
+| [286790](https://store.steampowered.com/app/286790/) | Falcon AT | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [327400](https://store.steampowered.com/app/327400/) | Sid Meier's Colonization (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [329650](https://store.steampowered.com/app/329650/) | NAM | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358170](https://store.steampowered.com/app/358170/) | Arctic Adventure | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
