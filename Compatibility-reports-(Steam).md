@@ -1,5 +1,7 @@
 Place for compatibility reports until better solution will be found.
 
+List is sorted by game's App ID, use CTRL+F to search for a specific title.
+
 Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 
 | AppId | Name | Rating | Version | Comments, problems |
@@ -30,6 +32,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358280](https://store.steampowered.com/app/358280/) | Alien Carnage / Halloween Harry | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358310](https://store.steampowered.com/app/358310/) | Blake Stone: Planet Strike | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358320](https://store.steampowered.com/app/358320/) | Realms of Chaos | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
+| [358330](https://store.steampowered.com/app/358330/) | Pharaoh's Tomb | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358340](https://store.steampowered.com/app/358340/) | Word Rescue | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358350](https://store.steampowered.com/app/358350/) | Secret Agent | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358360](https://store.steampowered.com/app/358360/) | Raptor: Call of the Shadows (1994 Classic Edition) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
