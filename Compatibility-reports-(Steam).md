@@ -35,6 +35,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358230](https://store.steampowered.com/app/358230/) | Paganitzu | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358240](https://store.steampowered.com/app/358240/) | Monuments of Mars | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358280](https://store.steampowered.com/app/358280/) | Alien Carnage / Halloween Harry | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
+| [358300](https://store.steampowered.com/app/358300/) | Major Stryker | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358310](https://store.steampowered.com/app/358310/) | Blake Stone: Planet Strike | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358320](https://store.steampowered.com/app/358320/) | Realms of Chaos | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358330](https://store.steampowered.com/app/358330/) | Pharaoh's Tomb | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
