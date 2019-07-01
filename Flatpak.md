@@ -14,9 +14,13 @@ steam-dos will expand `%install_dir%` to the absolute path pointing to the game 
 
 #### For a single game
 
-Set launch options: `SDOS_DOSBOX_CMD="flatpak run --filesystem=%install_dir% com.dosbox.DOSBox" %command%`
+Set launch options:
+
+    SDOS_DOSBOX_CMD="flatpak run --filesystem=%install_dir% com.dosbox.DOSBox" %command%
 
 ## Bugs and issues
 
-* [steam-dos bugtracker](https://github.com/dreamer/steam-dos/issues) - use it if the problem can be reproduced with DOSBox installed using your native package (`.rpm`, `.deb`, etc), otherwise:
+Usage of DOSBox through Flatpak results in significant drop in performance - please follow this issue on package bug tracker:
 * [flathub DOSBox bugtracker](https://github.com/flathub/com.dosbox.DOSBox/issues)
+
+If you found a problem, that can be reproduced with your native package (`.rpm`, `.deb`, etc), then report it on  [steam-dos bugtracker](https://github.com/dreamer/steam-dos/issues), please.
