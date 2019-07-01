@@ -19,6 +19,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [9160](https://store.steampowered.com/app/9160/) | Master Levels for Doom II | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
 | [9180](https://store.steampowered.com/app/9180/) | Commander Keen | Platinum | 0.74-2 | Every game seemed to work perfect, Fedora 29 -- dreamer_
 | [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Platinum | 0.74-2 | With MIDI turned on and soundfont "Timbres of Heaven" dosbox crashes when playing 5th level (when using elevator); just use different font, Fedora 30 -- dreamer_
+| [38400](https://store.steampowered.com/app/38400/) | Fallout: A Post Nuclear Role Playing Game | Bronze | 0.74-3 | Does not include DOS executables, requiring extra files, see [[Incoming games]], overlay is not working, Arch Linux -- Faalagorn
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Gold | 0.74-2 | Lock mouse with ctrl-F10 in window mode -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
 | [204630](https://store.steampowered.com/app/204630/) | Retro City Rampage™ DX | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
