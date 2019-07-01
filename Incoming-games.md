@@ -10,7 +10,7 @@
     * `DOS32A` is using permissive license, so we can bundle it with steam-dos (TODO: double check) -- dreamer_
     * Not sure if we should bundle binary file (and probably use `git-lfs` for that) or try to cross-compile ourselves - to be investigated -- dreamer_
 
-4. Obtain `hmidet.386` and `hmidrv.386` either from the original game, a different DOS game or finding them online (without them, sound will probably not work).
+4. Obtain `HMIDET.386` and `HMIDRV.386`. Originally shipped with the game, but could also be found from [Human Machine Interactive website](http://web.archive.org/web/19970225190838/http://www.humanmachine.com/PUB/SETUP40.ZIP) – they are also mirrored [here](http://www.r-t-c-m.com/knowledge-base/downloads-rtcm/tekwar-tools/) (without them, sound will probably not work).
 
     * Maybe Lutris already distributes it? I have legal access to those files through Fallout 1 on CD-Action CD -- dreamer_
     * There might be multiple versions of those files floating around - i was wondering what these files actually are, so:
