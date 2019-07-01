@@ -18,6 +18,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Platinum | 0.74-2 | With MIDI turned on and soundfont "Timbres of Heaven" dosbox crashes when playing 5th level (when using elevator); just use different font, Fedora 30 -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Gold | 0.74-2 | Lock mouse with ctrl-F10 in window mode -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
+| [204630](https://store.steampowered.com/app/204630/) | Retro City Rampage™ DX | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-2 | Vanilla dosbox does not support GLide; steam-dos 0.3.2 starts the game in software rendering mode -- dreamer_
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-3 | Approximately 20FPS in areas, choppy performance overall. -- MicrosoftTakeover
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | 0.74-2 | **(Free to play)** Tested on Fedora 29 -- dreamer_
