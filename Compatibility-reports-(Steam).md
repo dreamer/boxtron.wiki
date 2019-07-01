@@ -10,6 +10,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [2280](https://store.steampowered.com/app/2280/) | Ultimate Doom | Platinum | 0.74-2 | Fedora 30 -- dreamer_
 | [2290](https://store.steampowered.com/app/2290/) | Final Doom | Platinum  | 0.74-2 | Fedora 30 -- dreamer_
 | [2300](https://store.steampowered.com/app/2300/) | Doom II | Platinum  | 0.74-2 | Fedora 30 -- dreamer_
+| [2310](https://store.steampowered.com/app/2310/) | Quake | Platinum  | 0.74-3 | Runs fine, no CD music. -- MicrosoftTakeover
 | [7650](https://store.steampowered.com/app/7650/) | X-COM: Terror From the Deep | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [7660](https://store.steampowered.com/app/7660/) | X-COM: Apocalypse | Platinum | 0.74-2 | Tested on Fedora 29 -- dreamer_
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
