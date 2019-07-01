@@ -3,17 +3,18 @@ You can use steam-dos with [DOSBox flatpak package](https://flathub.org/apps/det
 ### Installation
 
     $ sudo flatpak install flathub com.dosbox.DOSBox
-    $ sudo flatpak override --filesystem=home com.dosbox.DOSBox
 
 #### For all games
 
 You need to override [`dosbox.cmd`](Configuration#dosboxcmd). Edit `~/.config/steam-dos.conf`:
 
-    cmd = flatpak run com.dosbox.DOSBox
+    cmd = flatpak run --filesystem=%install_dir% com.dosbox.DOSBox
+
+steam-dos will expand `%install_dir%` to the absolute path pointing to the game installation directory, blocking DOSBox from accessing any files outside of that sandbox.
 
 #### For a single game
 
-Set launch options: `SDOS_DOSBOX_CMD="flatpak run com.dosbox.DOSBox" %command%`
+Set launch options: `SDOS_DOSBOX_CMD="flatpak run --filesystem=%install_dir% com.dosbox.DOSBox" %command%`
 
 ## Bugs and issues
 
