@@ -32,6 +32,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358320](https://store.steampowered.com/app/358320/) | Realms of Chaos | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358340](https://store.steampowered.com/app/358340/) | Word Rescue | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358350](https://store.steampowered.com/app/358350/) | Secret Agent | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [358360](https://store.steampowered.com/app/358360/) | Raptor: Call of the Shadows (1994 Classic Edition) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358370](https://store.steampowered.com/app/358370/) | Terminal Velocity | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358380](https://store.steampowered.com/app/358380/) | Wacky Wheels | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | 0.74-2 | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
