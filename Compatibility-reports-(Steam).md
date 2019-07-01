@@ -29,6 +29,8 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
 | [327400](https://store.steampowered.com/app/327400/) | Sid Meier's Colonization (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [329650](https://store.steampowered.com/app/329650/) | NAM | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [358170](https://store.steampowered.com/app/358170/) | Arctic Adventure | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [358180](https://store.steampowered.com/app/358180/) | Bio Menace | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358190](https://store.steampowered.com/app/358190/) | Blake Stone: Aliens of Gold | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358210](https://store.steampowered.com/app/358210/) | Monster Bash | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358220](https://store.steampowered.com/app/358220/) | Mystic Towers | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
