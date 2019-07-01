@@ -29,6 +29,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [327400](https://store.steampowered.com/app/327400/) | Sid Meier's Colonization (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [329650](https://store.steampowered.com/app/329650/) | NAM | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358190](https://store.steampowered.com/app/358190/) | Blake Stone: Aliens of Gold | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
+| [358220](https://store.steampowered.com/app/358220/) | Mystic Towers | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358230](https://store.steampowered.com/app/358230/) | Paganitzu | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358280](https://store.steampowered.com/app/358280/) | Alien Carnage / Halloween Harry | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [358310](https://store.steampowered.com/app/358310/) | Blake Stone: Planet Strike | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
