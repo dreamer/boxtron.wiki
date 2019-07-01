@@ -23,6 +23,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [204630](https://store.steampowered.com/app/204630/) | Retro City Rampage™ DX | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-2 | Vanilla dosbox does not support GLide; steam-dos 0.3.2 starts the game in software rendering mode -- dreamer_
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-3 | Approximately 20FPS in areas, choppy performance overall. -- MicrosoftTakeover
+| [225140](https://store.steampowered.com/app/225140/) | Duke Nukem 3D: Megaton Edition | Gold | 0.74-3 | Right click and run Duke Nukem 3D (Classic). Set Soundcard to Soundblaster & Change Interrupt to IRQ 7, Set Music to General MIDI, under Screen Setup change mode to VESA 800x600, you may now start the game and enjoy. -- MicrosoftTakeover
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | 0.74-2 | **(Free to play)** Tested on Fedora 29 -- dreamer_
 | [270750](https://store.steampowered.com/app/270750/) | Realms of Arkania 2 - Star Trail Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
