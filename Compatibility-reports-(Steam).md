@@ -13,7 +13,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [2290](https://store.steampowered.com/app/2290/) | Final Doom | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [2300](https://store.steampowered.com/app/2300/) | Doom II | Platinum | 0.74-2 | Fedora 30 -- dreamer_
 | [2300](https://store.steampowered.com/app/2300/) | Doom II | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [2310](https://store.steampowered.com/app/2310/) | Quake | Platinum  | 0.74-3 | Runs fine, no CD music. -- MicrosoftTakeover
+| [2310](https://store.steampowered.com/app/2310/) | Quake | Platinum  | 0.74-3 | Runs fine, no music -- MicrosoftTakeover
 | [7650](https://store.steampowered.com/app/7650/) | X-COM: Terror From the Deep | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [7660](https://store.steampowered.com/app/7660/) | X-COM: Apocalypse | Platinum | 0.74-2 | Tested on Fedora 29 -- dreamer_
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
@@ -27,8 +27,9 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
 | [204630](https://store.steampowered.com/app/204630/) | Retro City Rampage™ DX | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-2 | Vanilla dosbox does not support GLide; steam-dos 0.3.2 starts the game in software rendering mode -- dreamer_
-| [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-3 | Approximately 20FPS in areas, choppy performance overall. -- MicrosoftTakeover
-| [225140](https://steamdb.info/app/225140/) | Duke Nukem 3D: Megaton Edition | Platinum | 0.74-3 | Right click and run Duke Nukem 3D (Classic). -- MicrosoftTakeover
+| [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-3 | Approximately 20FPS in areas, choppy performance overall -- MicrosoftTakeover
+| [225140](https://steamdb.info/app/225140/) | Duke Nukem 3D: Megaton Edition | Platinum | 0.74-3 | Right click and run Duke Nukem 3D (Classic) -- MicrosoftTakeover
+| [225160](https://steamdb.info/app/225140/) | Shadow Warrior Classic Redux | Platinum | 0.74-3 | Right click and run Shadow Warrior Classic (1997) -- MicrosoftTakeover
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | 0.74-2 | **(Free to play)** Tested on Fedora 29 -- dreamer_
 | [270750](https://store.steampowered.com/app/270750/) | Realms of Arkania 2 - Star Trail Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
@@ -58,7 +59,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | 0.74-2 | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
 | [358400](https://store.steampowered.com/app/358400/) | Shadow Warrior (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358410](https://store.steampowered.com/app/358410/) | Rise of the Triad: Dark War | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [358420](https://store.steampowered.com/app/358420/) | Xenophage: Alien Bloodsport | Platinum | 0.74-3 | On the setup screen I selected 'General Midi' for music, 'Soundblaster' for sound, and 'Super VGA' on. Works perfectly. -- MicrosoftTakeover
+| [358420](https://store.steampowered.com/app/358420/) | Xenophage: Alien Bloodsport | Platinum | 0.74-3 | On the setup screen I selected 'General Midi' for music, 'Soundblaster' for sound, and 'Super VGA' on -- MicrosoftTakeover
 | [358440](https://store.steampowered.com/app/358440/) | Dark Ages | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [374080](https://store.steampowered.com/app/374080/) | Falcon | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
