@@ -64,6 +64,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358440](https://store.steampowered.com/app/358440/) | Dark Ages | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
 | [374080](https://store.steampowered.com/app/374080/) | Falcon | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [400370](https://store.steampowered.com/app/400370/) | Normality | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [410700](https://steamdb.info/app/410700/) | System Shock: Classic | Platinum | 0.74-2 | Included with [SS:Enhanced Edition](https://store.steampowered.com/app/410710/System_Shock_Enhanced_Edition/); works perfect on Fedora 29 -- dreamer_
 | [456540](https://store.steampowered.com/app/456540/) | STAR WARS™: Rebel Assault I + II | Platinum | 0.74-3 | Rebel Assault I: Change soundcard IRQ to 7, change input to mouse. Rebel Assault II: Works out of the box. -- MicrosoftTakeover
 | [495700](https://store.steampowered.com/app/495700/) | Gabriel Knight: Sins of the Father® | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
