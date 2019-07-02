@@ -56,6 +56,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358370](https://store.steampowered.com/app/358370/) | Terminal Velocity | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358380](https://store.steampowered.com/app/358380/) | Wacky Wheels | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358390](https://store.steampowered.com/app/358390/) | Stargunner | Silver | 0.74-2 | **(Free to play)** Too fast, can be mitigated with cpu.cycles, but not solved -- dreamer_
+| [358400](https://store.steampowered.com/app/358400/) | Shadow Warrior (Classic) | Platinum | 0.74-3 | Push 'a' when prompted. -- MicrosoftTakeover
 | [358410](https://store.steampowered.com/app/358410/) | Rise of the Triad: Dark War | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358420](https://store.steampowered.com/app/358420/) | Xenophage: Alien Bloodsport | Platinum | 0.74-3 | On the setup screen I selected 'General Midi' for music, 'Soundblaster' for sound, and 'Super VGA' on. Works perfectly. -- MicrosoftTakeover
 | [358440](https://store.steampowered.com/app/358440/) | Dark Ages | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
