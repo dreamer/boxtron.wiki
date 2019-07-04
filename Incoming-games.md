@@ -18,7 +18,7 @@
         * `HMIDRV.i386` - accompanying set of drivers, seems like up to several hundred bytes per driver. It's entirely possible they were already reimplemented by someone -- dreamer_
  
 
-5. Either use `SOUND.EXE` if you have a DOS copy to configure sound deviece, or manually edit `fallout.cfg` to include `device=57344`, `dma=1`, `irq=7` and `port=544` (other values might work as well, feel free to experiment).
+5. Either use `SOUND.EXE` if you have a DOS copy to configure sound deviece, or manually edit `fallout.cfg` to include `device=57344`, `dma=1`, `irq=7` and `port=544` (other values might work as well, feel free to experiment). Then set `art_cache_size=5`, else the game will crash.
 
     I will implement setting these values in cfg file automatically, but outside of master until we'll have fully working solution -- dreamer_
 
