@@ -65,7 +65,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358410](https://store.steampowered.com/app/358410/) | Rise of the Triad: Dark War | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358420](https://store.steampowered.com/app/358420/) | Xenophage: Alien Bloodsport | Platinum | 0.74-3 | On the setup screen I selected 'General Midi' for music, 'Soundblaster' for sound, and 'Super VGA' on -- MicrosoftTakeover
 | [358440](https://store.steampowered.com/app/358440/) | Dark Ages | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
+| [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [374080](https://store.steampowered.com/app/374080/) | Falcon | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [400370](https://store.steampowered.com/app/400370/) | Normality | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [410700](https://steamdb.info/app/410700/) | System Shock: Classic | Platinum | 0.74-2 | Included with [SS:Enhanced Edition](https://store.steampowered.com/app/410710/System_Shock_Enhanced_Edition/); works perfect on Fedora 29 -- dreamer_
