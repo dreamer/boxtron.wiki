@@ -50,4 +50,4 @@ Build an initial version of compatiblitity tool
 
 * [ioquake3](https://github.com/ioquake/ioq3); works for: [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/); GPLv2; requires dependencies beyound steam runtime: NO
 * [openxcom](https://github.com/OpenXcom/OpenXcom); works for: [7760](https://steamdb.info/app/7760/), [7650](https://steamdb.info/app/7650/); GPLv3; requires dependencies beyound steam runtime: YES
-* [openjk](https://github.com/JACoders/OpenJK); works for: [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/); GPLv2; requires dependencies beyound steam runtime: ???
+* [openjk](https://github.com/JACoders/OpenJK); works for: [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/); GPLv2; requires dependencies beyond steam runtime: ???
