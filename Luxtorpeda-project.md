@@ -1,5 +1,7 @@
 Luxtorpeda will be a Steam Play compatibility tool to run existing games using Linux native, open source engines.
 
+If you want to help or have any questions, ask them on steam-dos Discord channel: https://discord.gg/8mFhUPX
+
 ### Project overview
 
 There are two main components to build:
