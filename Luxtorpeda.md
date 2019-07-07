@@ -55,7 +55,7 @@ Build an initial version of compatiblitity tool
 
 | Engine | App IDs | License | Runtime* | Comments...
 |---	|---	|---	|---	|---	|
-[devilutionX](https://github.com/diasurgical/devilutionX) | [GOG](https://www.gogdb.org/product/1412601690) | [Unlicense](https://github.com/diasurgical/devilutionX/blob/master/LICENSE) | ??? | 64bit native Linux build are currently not in a playable state ([Source](https://aur.archlinux.org/cgit/aur.git/tree/devilutionx.install?h=devilutionx-git))
+[devilutionX](https://github.com/diasurgical/devilutionX) | [GOG](https://www.gogdb.org/product/1412601690) | [Unlicense](https://github.com/diasurgical/devilutionX/blob/master/LICENSE) | ??? | 64bit native Linux build are currently not in a playable state ([Source](https://github.com/diasurgical/devilutionX))
 [ioquake3](https://github.com/ioquake/ioq3) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | NO |
 [OpenJK](https://github.com/JACoders/OpenJK) | [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/) | GPLv3 | ??? |
 [OpenMW](https://github.com/OpenMW/openmw) | [22320](https://steamdb.info/app/22320/) | [GPLv3](https://github.com/OpenMW/openmw/blob/master/LICENSE) | ??? |
