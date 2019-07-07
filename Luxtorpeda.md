@@ -20,6 +20,10 @@ There are two main components to build:
     * For each game package, a separate CI will need to be created: working on repo with game source code and library dependencies added as Git submodules and GitLab CI running steam runtime docker image. GitLab CI is used, because it has an ability to pull arbitrary docker image from docker hub.
     * Built packages need to be automatically listed and published as a manifest for compatibility tool to download - this way there'll be no need for releasing a new tool version to download game packages added in future.
 
+### Initial announcement (reddit, steam communities, game communities, etc)
+
+Use steam-dos 0.5.0 release ("Boxtron") to piggyback Luxtorpeda 0.1.0 release. Hopefully it will get enough attention to attrack new members to community.
+
 ### Tasks
 
 Reserve Luxtorpeda org name:
