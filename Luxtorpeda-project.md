@@ -1,1 +1,50 @@
-A page to plan and organize.
+Luxtorpeda will be a Steam Play compatibility tool to run existing games using Linux native, open source engines.
+
+### Project overview
+
+There are two main components to build:
+
+1) Compatibility tool itself. It will be similar to steam-dos, but in some aspects simpler. It needs to have following features:
+
+    * ability to download files from (our own) repository and install them on first run. This is already implemented in steam-dos (branch `next`); luxtorpeda will follow the same design, but needs to be more robust.
+    * download a manifest describing mappings steam_app_id -> package to download
+    * inject itself into `%command%`, same way steam-dos does
+
+    _More features will be needed in the future, such as an ability to upgrade the package to newer build. Python was safe choice for building steam-dos, but for a new project I would prefer to use Rust in face of limitations of building software that should be running on wide variety of Linux distributions (old and new)._
+
+2) Repository of game "packages" compiled against Steam Runtime.
+
+    * [steam runtime](https://github.com/ValveSoftware/steam-runtime) has an option of being built as a docker image for some time. Proton is built using version 'scout'; next big version of steam runtime will be called 'tiny'. We can use scout for now. Only 64-bit steam runtime should be used to reduce complexity.
+    * For each game package, a separate CI will need to be created: working on repo with game source code and library dependencies added as Git submodules and GitLab CI running steam runtime docker image. GitLab CI is used, because it has an ability to pull arbitrary docker image from docker hub.
+    * Built packages need to be automatically listed and published as a manifest for compatibility tool to download - this way there'll be no need for releasing a new tool version to download game packages added in future.
+
+### Tasks
+
+Reserve Luxtorpeda org name:
+
+* GitLab DONE: https://gitlab.com/luxtorpeda
+* GitHub ONGOING: _name is being squatted, waiting for resolving of GitHub ticket; I will publish project under my name until it's resolved_
+* Docker Hub: DONE: https://hub.docker.com/u/luxtorpeda
+
+Steam Runtime docker image
+
+* Build ONGOING: _done only locally, procedure needs to be automated and documented for handling of runtime updates_
+* Test upload DONE: https://hub.docker.com/r/luxtorpeda/steam-runtime-amd64-beta
+* Test CI DONE: image can be used: https://gitlab.com/luxtorpeda/test-1/pipelines
+
+Build first game package
+
+* Select first game engine DONE: https://github.com/ioquake/ioq3 _requires NO additional dependencies, plain Steam Runtime seems to be enough to build and deploy_
+* Set up build ONGOING: _done only locally, repo with it's own CI needs to be set up_
+* Set up package hosting: TBD _maybe GitLab allows for LFS artifacts to be downloaded from stable urls?_
+
+Build an initial version of compatiblitity tool
+
+* Set up and test Rust build in Steam Runtime context
+* Create simplest working version of the tool in Rust
+* Maybe make a prototype in Python, if it will unblock some other developer to work in parallel on other task
+
+### List of game engines to work with:
+
+* [ioquake3](https://github.com/ioquake/ioq3); works for: [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/); GPLv2
+* [openxcom](https://github.com/OpenXcom/OpenXcom); works for: [7760](https://steamdb.info/app/7760/), [7650](https://steamdb.info/app/7650/); GPLv3
