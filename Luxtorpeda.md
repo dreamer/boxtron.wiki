@@ -50,8 +50,15 @@ Build an initial version of compatiblitity tool
 * Create simplest working version of the tool in Rust
 * Maybe make a prototype in Python, if it will unblock some other developer to work in parallel on other task
 
+
 ### List of game engines to work with:
 
-* [ioquake3](https://github.com/ioquake/ioq3); works for: [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/); GPLv2; requires dependencies beyound steam runtime: NO
-* [openxcom](https://github.com/OpenXcom/OpenXcom); works for: [7760](https://steamdb.info/app/7760/), [7650](https://steamdb.info/app/7650/); GPLv3; requires dependencies beyound steam runtime: YES
-* [openjk](https://github.com/JACoders/OpenJK); works for: [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/); GPLv2; requires dependencies beyond steam runtime: ???
+| Engine | App IDs | License | Runtime* | Comments...
+|---	|---	|---	|---	|---	|
+[devilutionX](https://github.com/diasurgical/devilutionX) | [GOG](https://www.gogdb.org/product/1412601690) | [Unlicense](https://github.com/diasurgical/devilutionX/blob/master/LICENSE) | ??? | 64bit native Linux build are currently not in a playable state ([Source](https://aur.archlinux.org/cgit/aur.git/tree/devilutionx.install?h=devilutionx-git))
+[ioquake3](https://github.com/ioquake/ioq3) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | NO |
+[OpenJK](https://github.com/JACoders/OpenJK) | [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/) | GPLv3 | ??? |
+[OpenMW](https://github.com/OpenMW/openmw) | [22320](https://steamdb.info/app/22320/) | [GPLv3](https://github.com/OpenMW/openmw/blob/master/LICENSE) | ??? |
+[OpenXcom](https://github.com/OpenXcom/OpenXcom) | [7650](https://steamdb.info/app/7650/), [7760](https://steamdb.info/app/7760/) | GPLv3 | YES |
+
+*Requires additional dependencies beyond what is provided by the Steam Runtime
