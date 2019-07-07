@@ -48,5 +48,5 @@ Build an initial version of compatiblitity tool
 
 ### List of game engines to work with:
 
-* [ioquake3](https://github.com/ioquake/ioq3); works for: [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/); GPLv2
-* [openxcom](https://github.com/OpenXcom/OpenXcom); works for: [7760](https://steamdb.info/app/7760/), [7650](https://steamdb.info/app/7650/); GPLv3
+* [ioquake3](https://github.com/ioquake/ioq3); works for: [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/); GPLv2; requires dependencies beyound steam runtime: NO
+* [openxcom](https://github.com/OpenXcom/OpenXcom); works for: [7760](https://steamdb.info/app/7760/), [7650](https://steamdb.info/app/7650/); GPLv3; requires dependencies beyound steam runtime: YES
