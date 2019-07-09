@@ -46,8 +46,9 @@ Build first game package
 
 Build an initial version of compatiblitity tool
 
+* Build new stub compatibility tool in Rust DONE: mirrors: https://github.com/dreamer/luxtorpeda, https://gitlab.com/luxtorpeda/luxtorpeda.
 * Set up and test Rust build in Steam Runtime context
-* Create simplest working version of the tool in Rust
+* Create simplest working version of the tool in Rust IN_PROGRESS
 * Maybe make a prototype in Python, if it will unblock some other developer to work in parallel on other task
 
 
