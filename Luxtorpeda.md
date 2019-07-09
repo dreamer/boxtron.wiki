@@ -62,6 +62,7 @@ Build an initial version of compatiblitity tool
 [OpenJK](https://github.com/JACoders/OpenJK) | [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/) | GPLv3 | ??? |
 [OpenMW](https://github.com/OpenMW/openmw) | [22320](https://steamdb.info/app/22320/) | [GPLv3](https://github.com/OpenMW/openmw/blob/master/LICENSE) | ??? |
 [OpenXcom](https://github.com/OpenXcom/OpenXcom) | [7650](https://steamdb.info/app/7650/), [7760](https://steamdb.info/app/7760/) | GPLv3 | YES |
+[Whispers of a Machine AGS engine](https://github.com/josthas/WoaMAGS) | [631570](https://steamdb.info/app/631570/) | Artistic License 2.0 + mixed | ??? | 
 [xoreos](https://github.com/xoreos/xoreos) | [2760](https://steamdb.info/app/2760/), [7110](https://steamdb.info/app/7110/), [17450](https://steamdb.info/app/17450/), [20900](https://steamdb.info/app/20900/), [32370](https://steamdb.info/app/32370/), [47810](https://steamdb.info/app/47810/), [47900](https://steamdb.info/app/47900/), [208580](https://steamdb.info/app/208580/) | GPLv3 | ??? | Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is no longer available to buy from Steam. Not sure about Nevewinter Nights: Enhanced Edition support.
 
 *Requires additional dependencies beyond what is provided by the Steam Runtime
