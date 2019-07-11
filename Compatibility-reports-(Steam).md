@@ -78,4 +78,4 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [733760](https://store.steampowered.com/app/733760/) | Megarace 2 | Gold | 0.74-2 | Racing with mouse works ok, racing with keyboard triggers a bug in dosbox after few seconds -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-2 | **(Free to play)** -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-
+| [768480](https://store.steampowered.com/app/768480/) | Chamber of the Sci-Mutant Priestess (aka Kult) | Platinum | 0.74-3 | Fedora 30 -- dreamer_
