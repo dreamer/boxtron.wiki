@@ -1,5 +1,7 @@
 # Fallout
 
+*Note: As of steam-dos 0.4.2, Fallout support was implemented; leaving discussion below for additional info.*
+
 1. Install game normally.
 2. Obtain `FALLOUT.EXE` from either the DOS version, [official 1.1 DOS patch](http://www.nma-fallout.com/resources/fallout-official-v1-1-patch-dos.49/) or [unofficial 1.2 Fixd](https://github.com/Sduibek/fixtsrc/releases).
 
