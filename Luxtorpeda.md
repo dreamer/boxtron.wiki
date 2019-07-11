@@ -54,6 +54,8 @@ Build an initial version of compatiblitity tool
 
 ### List of game engines to work with:
 
+Great list of potential candidates: https://osgameclones.com/
+
 | Engine | App IDs | License | Runtime* | Comments...
 |---	|---	|---	|---	|---	|
 [devilutionX](https://github.com/diasurgical/devilutionX) | [GOG](https://www.gogdb.org/product/1412601690) | [Unlicense](https://github.com/diasurgical/devilutionX/blob/master/LICENSE) | ??? | 64bit native Linux build are currently not in a playable state ([Source](https://github.com/diasurgical/devilutionX))
