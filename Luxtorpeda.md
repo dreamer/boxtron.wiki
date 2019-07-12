@@ -16,7 +16,7 @@ There are two main components to build:
 
 2) Repository of game "packages" compiled against Steam Runtime.
 
-    * [steam runtime](https://github.com/ValveSoftware/steam-runtime) has an option of being built as a docker image for some time. Proton is built using version 'scout'; next big version of steam runtime will be called 'tiny'. We can use scout for now. Only 64-bit steam runtime should be used to reduce complexity.
+    * [steam runtime](https://github.com/ValveSoftware/steam-runtime) has an option of being built as a docker image for some time. ~~Proton is built using version 'scout'; next big version of steam runtime will be called 'heavy'. We can use scout for now.~~ `heavy` is now used as default in Steam Beta. Only 64-bit steam runtime should be used to reduce complexity.
     * For each game package, a separate CI will need to be created: working on repo with game source code and library dependencies added as Git submodules and GitLab CI running steam runtime docker image. GitLab CI is used, because it has an ability to pull arbitrary docker image from docker hub.
     * Built packages need to be automatically listed and published as a manifest for compatibility tool to download - this way there'll be no need for releasing a new tool version to download game packages added in future.
 
