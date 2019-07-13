@@ -58,6 +58,7 @@ Great list of potential candidates: https://osgameclones.com/
 
 | Engine | App IDs | License | Runtime* | Comments...
 |---	|---	|---	|---	|---	|
+[Cortex Command](https://github.com/DataRealms/CCOSS) | [209670](https://store.steampowered.com/app/209670) | AGPLv3 |  ??? |
 [devilutionX](https://github.com/diasurgical/devilutionX) | [GOG](https://www.gogdb.org/product/1412601690) | [Unlicense](https://github.com/diasurgical/devilutionX/blob/master/LICENSE) | ??? | 64bit native Linux build are currently not in a playable state ([Source](https://github.com/diasurgical/devilutionX))
 [Falltergeist](https://github.com/falltergeist/falltergeist) | [38410](https://steamdb.info/app/38410) | GPLv3 | ??? | Fallout 1 is planned after release. Fallout 2 don't work completely yet. 
 [ioquake3](https://github.com/ioquake/ioq3) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | NO |
