@@ -1,3 +1,8 @@
+# Descent 2
+
+Read and comment here: https://github.com/dreamer/steam-dos/issues/20
+
+
 # Fallout
 
 *Note: As of steam-dos 0.4.2, Fallout support was implemented; leaving discussion below for additional info.*
