@@ -14,6 +14,8 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [2300](https://store.steampowered.com/app/2300/) | Doom II | Platinum | 0.74-2 | Fedora 30 -- dreamer_
 | [2300](https://store.steampowered.com/app/2300/) | Doom II | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [2310](https://store.steampowered.com/app/2310/) | Quake | Platinum  | 0.74-3 | Runs fine, no music -- MicrosoftTakeover
+| [2360](https://store.steampowered.com/app/2360/) | HeXen: Beyond Heretic | Platinum | 0.74-3 | Fedora 30 -- dreamer_
+| [2390](https://store.steampowered.com/app/2390/) | Heretic: Shadow of the Serpent Riders | Platinum | 0.74-3 | Fedora 30 -- dreamer_
 | [7650](https://store.steampowered.com/app/7650/) | X-COM: Terror From the Deep | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [7660](https://store.steampowered.com/app/7660/) | X-COM: Apocalypse | Platinum | 0.74-2 | Tested on Fedora 29 -- dreamer_
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
@@ -32,6 +34,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [225160](https://steamdb.info/app/225140/) | Shadow Warrior Classic Redux | Platinum | 0.74-3 | Right click and run Shadow Warrior Classic (1997) -- MicrosoftTakeover
 | [238070](https://store.steampowered.com/app/238070/) | Shadow Warrior Classic (1997) | Platinum | 0.74-2 | **(Free to play)** Tested on Fedora 29 -- dreamer_
 | [270750](https://store.steampowered.com/app/270750/) | Realms of Arkania 2 - Star Trail Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [282010](https://store.steampowered.com/app/282010/) | Carmageddon Max Pack | Bronze | 0.74-3 | Glide version does not work with vanilla DOSBox, software rendering has terrible artifacts in 64-bit DOSBox -- dreamer_
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
 | [283430](https://store.steampowered.com/app/283430/) | Litil Divil | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [286790](https://store.steampowered.com/app/286790/) | Falcon AT | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
