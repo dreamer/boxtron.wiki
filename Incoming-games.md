@@ -36,3 +36,5 @@ Read and comment here: https://github.com/dreamer/steam-dos/issues/20
 # Quake
 
 Steam version comes without music ISO bundled. According to [PCGW](https://pcgamingwiki.com/wiki/Quake), it's possible to restore music functionality (maybe it's already bundled in pak files)? -- dreamer_
+
+Some info on restoring music on vkQuake project: https://github.com/Novum/vkQuake#optional---music--soundtrack
