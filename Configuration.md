@@ -18,6 +18,18 @@ The filename of a soundfont file used by software MIDI synthesiser. steam-dos wi
 
 Defaults to: `FluidR3_GM.sf2`. If not found, then `default.sf2`.
 
+#### midi.use_sequencer
+
+You can name your preferred MIDI synthesiser here to override the one picked by default. If not found then software synthesiser will be started as a fallback.
+
+Value is treated as a regular expression using Python syntax, matched against the name of a MIDI client (case-insensitive); to list MIDI clients connected, use: `$ aconnect -l`.
+
+For example, to match a client named "CASIO USB-MIDI", you can use value "casio".
+
+You can override this per-game with [`SDOS_USE_MIDI_SEQ`](Configuration#environment-and-configuration-variables) environment variable.
+
+Defaults to an empty string; steam-dos will look for known hardware and software synthesisers first - if not found, then software synthesiser (`midi.synthesiser`) will be started.
+
 #### midi.synthesiser
 
 Select the preferred software synthesiser. Can be either `timidity` or `fluidsynth` (you need to install it separately; if missing, steam-dos will fall-back to using Timidity).
@@ -86,6 +98,7 @@ These variables can be set in Steam client. For example, to force game to use yo
 | `SDOS_DOSBOX_CMD`     | command      | Use this command to run the game. Overrides value in `dosbox.cmd` setting.
 | `SDOS_NO_MIDI`        | `0` or `1`   | Set `1` to turn off software MIDI synthesiser.
 | `SDOS_NO_MIDI_PRESET` | `0` or `1`   | Set `1` to prevent patching of game files.
+| `SDOS_USE_MIDI_SEQ`   | regex        | Specify name of the MIDI sequencer you want to use.
 | `SDOS_RUN_EXE`        | path&nbsp;to&nbsp;file | Set path to executable file to be launched instead of Steam-selected one.<br> Example: `SDOS_RUN_EXE="GAME/SETUP.EXE" %command%`
 | `SDOS_SCREEN`         | number       | Set to the number of the screen, that you want the game to use. 
 | `SDOS_SIERRA_GAME`    | number       | Set to the number of the game in Sierra Launcher, that you want to start. Check `SierraLauncher.ini` file in the game's installation dir to learn which number corresponds to which game. Defaults to `1`. 
