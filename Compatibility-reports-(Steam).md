@@ -45,18 +45,18 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [329650](https://store.steampowered.com/app/329650/) | NAM | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358170](https://store.steampowered.com/app/358170/) | Arctic Adventure | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358180](https://store.steampowered.com/app/358180/) | Bio Menace | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [358190](https://store.steampowered.com/app/358190/) | Blake Stone: Aliens of Gold | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
+| [358190](https://store.steampowered.com/app/358190/) | Blake Stone: Aliens of Gold | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358210](https://store.steampowered.com/app/358210/) | Monster Bash | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358220](https://store.steampowered.com/app/358220/) | Mystic Towers | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358230](https://store.steampowered.com/app/358230/) | Paganitzu | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358240](https://store.steampowered.com/app/358240/) | Monuments of Mars | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358250](https://store.steampowered.com/app/358250/) | Cosmo's Cosmic Adventure | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358260](https://store.steampowered.com/app/358260/) | Crystal Caves | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [358280](https://store.steampowered.com/app/358280/) | Alien Carnage / Halloween Harry | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
+| [358280](https://store.steampowered.com/app/358280/) | Alien Carnage / Halloween Harry | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358290](https://store.steampowered.com/app/358290/) | Hocus Pocus | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358300](https://store.steampowered.com/app/358300/) | Major Stryker | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [358310](https://store.steampowered.com/app/358310/) | Blake Stone: Planet Strike | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
-| [358320](https://store.steampowered.com/app/358320/) | Realms of Chaos | Gold | 0.74-3 | Too slow. Increase cycles with CTRL-F12 -- MicrosoftTakeover
+| [358310](https://store.steampowered.com/app/358310/) | Blake Stone: Planet Strike | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [358320](https://store.steampowered.com/app/358320/) | Realms of Chaos | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358330](https://store.steampowered.com/app/358330/) | Pharaoh's Tomb | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358340](https://store.steampowered.com/app/358340/) | Word Rescue | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [358350](https://store.steampowered.com/app/358350/) | Secret Agent | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
