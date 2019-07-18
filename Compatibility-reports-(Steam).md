@@ -15,6 +15,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [2300](https://store.steampowered.com/app/2300/) | Doom II | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [2310](https://store.steampowered.com/app/2310/) | Quake | Platinum  | 0.74-3 | Runs fine, no music -- MicrosoftTakeover
 | [2360](https://store.steampowered.com/app/2360/) | HeXen: Beyond Heretic | Platinum | 0.74-3 | Fedora 30 -- dreamer_
+| [2370](https://store.steampowered.com/app/2370/) | HeXen: Deathkings of the Dark Citadel | Platinum | 0.74-3 | Platinum+, because it works better than on Windows ;) Missing music is automatically restored on startup - no manual patching required -- dreamer_
 | [2390](https://store.steampowered.com/app/2390/) | Heretic: Shadow of the Serpent Riders | Platinum | 0.74-3 | Fedora 30 -- dreamer_
 | [7650](https://store.steampowered.com/app/7650/) | X-COM: Terror From the Deep | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [7660](https://store.steampowered.com/app/7660/) | X-COM: Apocalypse | Platinum | 0.74-2 | Tested on Fedora 29 -- dreamer_
@@ -37,7 +38,8 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [282010](https://store.steampowered.com/app/282010/) | Carmageddon Max Pack | Bronze | 0.74-3 | Glide version does not work with vanilla DOSBox, software rendering has terrible artifacts in 64-bit DOSBox -- dreamer_
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
 | [283430](https://store.steampowered.com/app/283430/) | Litil Divil | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [286790](https://store.steampowered.com/app/286790/) | Falcon AT | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Platinum | 0.74-3 | steam-dos 0.4.0 Arch Linux -- MicrosoftTakeover
+| [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Bronze | 0.74-3 | Works too fast; tested with steam-dos 0.4.3 -- dreamer_
 | [292390](https://store.steampowered.com/app/292390/) | Realms of the Haunting | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [306350](https://store.steampowered.com/app/306350/) | Slipstream 5000 | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [308000](https://store.steampowered.com/app/308000/) | Gold Rush! Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
@@ -70,6 +72,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [358440](https://store.steampowered.com/app/358440/) | Dark Ages | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [371180](https://store.steampowered.com/app/371180/) | Super 3-D Noah's Ark | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [374080](https://store.steampowered.com/app/374080/) | Falcon | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [397330](https://store.steampowered.com/app/397330/) | Little Big Adventure (Original Edition) | 0.74-3 | Brief testing, but works perfectly as far as I can tell -- dreamer_
 | [400370](https://store.steampowered.com/app/400370/) | Normality | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [410700](https://steamdb.info/app/410700/) | System Shock: Classic | Platinum | 0.74-2 | Included with [SS:Enhanced Edition](https://store.steampowered.com/app/410710/System_Shock_Enhanced_Edition/); works perfect on Fedora 29 -- dreamer_
 | [456540](https://store.steampowered.com/app/456540/) | STAR WARS™: Rebel Assault I + II | Platinum | 0.74-3 | Rebel Assault I: Change soundcard IRQ to 7, change input to mouse. Rebel Assault II: Works out of the box. -- MicrosoftTakeover
