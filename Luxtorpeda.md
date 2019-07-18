@@ -31,6 +31,7 @@ Reserve Luxtorpeda org name:
 * GitLab DONE: https://gitlab.com/luxtorpeda
 * GitHub ONGOING: _name is being squatted, waiting for resolving of GitHub ticket; I will publish project under my name until it's resolved_
 * Docker Hub: DONE: https://hub.docker.com/u/luxtorpeda
+* domain name: bought
 
 Steam Runtime docker image
 
@@ -41,16 +42,16 @@ Steam Runtime docker image
 Build first game package
 
 * Select first game engine DONE: https://github.com/ioquake/ioq3 _requires NO additional dependencies, plain Steam Runtime seems to be enough to build and deploy_
-* Set up build ONGOING: _done only locally, repo with it's own CI needs to be set up_
+* Set up build DONE: template project and very first package built: https://gitlab.com/luxtorpeda/packages/ioq3
 * Set up package hosting: TBD _maybe GitLab allows for LFS artifacts to be downloaded from stable urls?_
 
 Build an initial version of compatiblitity tool
 
 * Build new stub compatibility tool in Rust DONE: mirrors: https://github.com/dreamer/luxtorpeda, https://gitlab.com/luxtorpeda/luxtorpeda.
 * Set up and test Rust build in Steam Runtime context
-* Create simplest working version of the tool in Rust IN_PROGRESS
-* Maybe make a prototype in Python, if it will unblock some other developer to work in parallel on other task
-
+* Create simplest working version of the tool in Rust DONE (runs Doki Doki Literature Club)
+* Initial version that can run Quake 3 Arena DONE (early version, needs to be prepackaged with zipped ioquake3)
+* Implement downloading of ioquake3 build artifacts instead of bundling them with the tool TBD
 
 ### List of game engines to work with:
 
