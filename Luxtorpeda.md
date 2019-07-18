@@ -2,6 +2,8 @@ Luxtorpeda will be a Steam Play compatibility tool to run existing games using L
 
 If you want to help or have any questions, ask on steam-dos Discord channel: https://discord.gg/8mFhUPX
 
+Luxtorpeda packages and CI on GitLab: https://gitlab.com/luxtorpeda
+
 ### Project overview
 
 There are two main components to build:
