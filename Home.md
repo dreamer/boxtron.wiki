@@ -6,4 +6,6 @@ Follow [Powered by DOSBox](https://store.steampowered.com/curator/35328265-Power
 
 Instructions on using sandboxed DOSBox: [Flatpak](Flatpak), [Snap](Snap)
 
+Some additional info for MIDI enthusiasts: [MIDI](MIDI).
+
 If you know some secret sauce to make a Steam game run through DOSBox, share it with us on "[Incoming games](Incoming-games)" page.
