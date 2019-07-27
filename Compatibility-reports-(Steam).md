@@ -21,6 +21,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [7660](https://store.steampowered.com/app/7660/) | X-COM: Apocalypse | Platinum | 0.74-2 | Tested on Fedora 29 -- dreamer_
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | 0.74-2 | Slow down scrolling speed in settings on tactical map -- dreamer_
 | [7760](https://store.steampowered.com/app/7760/) | X-COM: UFO Defense | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
+| [9000](https://store.steampowered.com/app/9000/) | Wolfenstein 3D: Spear of Destiny | Platinum | 0.74-3 | Fedora 30 -- dreamer_
 | [9160](https://store.steampowered.com/app/9160/) | Master Levels for Doom II | Platinum | 0.74-2 | Fedora 30 -- dreamer_
 | [9160](https://store.steampowered.com/app/9160/) | Master Levels for Doom II | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
 | [9180](https://store.steampowered.com/app/9180/) | Commander Keen | Platinum | 0.74-2 | Every game seemed to work perfect, Fedora 29 -- dreamer_
