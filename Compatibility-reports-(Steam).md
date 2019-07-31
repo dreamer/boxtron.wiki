@@ -86,4 +86,5 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-2 | **(Free to play)** -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [765890](https://store.steampowered.com/app/765890/) | Leisure Suit Larry 7: Love for Sail | Platinum | 0.74-3 | Fedora 30 -- dreamer_
+| [765910](https://store.steampowered.com/app/765910/) | Leisure Suit Larry 6: Shape Up Or Slip Out | Platinum | 0.74-3 | Testing VGA version (Betas -> vgaversion branch). Fedora 30 --dreamer_
 | [768480](https://store.steampowered.com/app/768480/) | Chamber of the Sci-Mutant Priestess (aka Kult) | Platinum | 0.74-3 | Fedora 30 -- dreamer_
