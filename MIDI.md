@@ -4,11 +4,11 @@ TODO: 3-4 sentence overview for new users.
 
 # List of supported games
 
-TODO: table of games indicating their midi compatibility; games where steam-dos provides auto-setup need to be clearly marked
+TODO: table of games indicating their midi compatibility; games where Boxtron provides auto-setup need to be clearly marked
 
 # Configuration
 
-TODO: describe the configuration options in steam-dos, where to find documentation on configuring timidity, etc
+TODO: describe the configuration options in Boxtron, where to find documentation on configuring timidity, etc
 
 # Soundfonts
 

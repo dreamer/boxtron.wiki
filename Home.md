@@ -1,4 +1,4 @@
-Welcome to the steam-dos wiki!
+Welcome to the Boxtron wiki!
 
 Check and contribute compatibility reports: [Steam](Compatibility-reports-(Steam)), [GOG](Compatibility-reports-(GOG))
 

@@ -30,7 +30,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Gold | 0.74-2 | Lock mouse with ctrl-F10 in window mode -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
 | [204630](https://store.steampowered.com/app/204630/) | Retro City Rampage™ DX | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-2 | Vanilla dosbox does not support GLide; steam-dos 0.3.2 starts the game in software rendering mode -- dreamer_
+| [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-2 | Vanilla dosbox does not support GLide; boxtron 0.3.2 starts the game in software rendering mode -- dreamer_
 | [224960](https://store.steampowered.com/app/224960/) | Tomb Raider I | Silver | 0.74-3 | Approximately 20FPS in areas, choppy performance overall -- MicrosoftTakeover
 | [225140](https://steamdb.info/app/225140/) | Duke Nukem 3D: Megaton Edition | Platinum | 0.74-3 | Right click and run Duke Nukem 3D (Classic) -- MicrosoftTakeover
 | [225160](https://steamdb.info/app/225140/) | Shadow Warrior Classic Redux | Platinum | 0.74-3 | Right click and run Shadow Warrior Classic (1997) -- MicrosoftTakeover
@@ -39,8 +39,8 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [282010](https://store.steampowered.com/app/282010/) | Carmageddon Max Pack | Bronze | 0.74-3 | Glide version does not work with vanilla DOSBox, software rendering has terrible artifacts in 64-bit DOSBox -- dreamer_
 | [283270](https://store.steampowered.com/app/283270/) | Jagged Alliance 1: Gold Edition | Platinum | 0.74-2 | Tested on Fedora 30 -- dreamer_
 | [283430](https://store.steampowered.com/app/283430/) | Litil Divil | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
-| [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Platinum | 0.74-3 | steam-dos 0.4.0 Arch Linux -- MicrosoftTakeover
-| [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Bronze | 0.74-3 | Works too fast; tested with steam-dos 0.4.3 -- dreamer_
+| [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Platinum | 0.74-3 | boxtron 0.4.0 Arch Linux -- MicrosoftTakeover
+| [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Bronze | 0.74-3 | Works too fast; tested with boxtron 0.4.3 -- dreamer_
 | [292390](https://store.steampowered.com/app/292390/) | Realms of the Haunting | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [306350](https://store.steampowered.com/app/306350/) | Slipstream 5000 | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [308000](https://store.steampowered.com/app/308000/) | Gold Rush! Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
