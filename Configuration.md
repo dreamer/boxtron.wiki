@@ -76,13 +76,13 @@ Global DOSBox configuration files (stored, e.g. in `~/.dosbox`) do *NOT* affect 
 
 #### Automatic .conf file
 
-These files are named `steam_dos_auto.conf` and reflect [Boxtron user settings](Configuration/#global-configuration-file) and runtime state of the machine when the game is starting.
+These files are named `boxtron_auto.conf` and reflect [Boxtron user settings](Configuration/#global-configuration-file) and runtime state of the machine when the game is starting.
 
 Values in this file can be overriden by editing user .conf file:
 
 #### User .conf file
 
-These files are named `steam_dos_<appid>_<hash>.conf`, user can override any DOSBox configuration value here (but take note, that future DOSBox versions might use incompatible configuration values).
+These files are named `boxtron_<appid>_<hash>.conf`, user can override any DOSBox configuration value here (but take note, that future DOSBox versions might use incompatible configuration values).
 
 Games that provide more than one launcher option through the Steam launcher will generate several user conf files, each with a different value of `<hash>`.
 
