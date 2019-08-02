@@ -49,7 +49,7 @@ https://github.com/duganchen/dosbox
 * An adaptation to SDL 2.0 (*hurray! -- dreamer_*)
 * Based on SVN exports (*:( -- dreamer_*)
 
-Improved by Glog78's SDL2 sound related patchs: https://github.com/Glog78/dosbox-sdl2
+buildfiles for Arch by Glog78 against SDL2_Sound (needed a patch) : https://github.com/Glog78/dosbox-sdl2
 
 ## DOSBox Daum
 
