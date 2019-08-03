@@ -82,6 +82,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [501970](https://store.steampowered.com/app/501970/) | Phantasmagoria 2: A Puzzle of Flesh | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [501990](https://store.steampowered.com/app/501990/) | Phantasmagoria | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [560350](https://store.steampowered.com/app/560350/) | Police Quest - SWAT | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [622830](https://store.steampowered.com/app/622830/) | Battle Chess | Platinum | 0.74-3 | Fedora -- dreamer_
 | [733760](https://store.steampowered.com/app/733760/) | Megarace 2 | Gold | 0.74-2 | Racing with mouse works ok, racing with keyboard triggers a bug in dosbox after few seconds; use dosbox-x if you want to use keyboard -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-2 | **(Free to play)** -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
