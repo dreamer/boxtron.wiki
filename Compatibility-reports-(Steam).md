@@ -1,3 +1,7 @@
+| ℹ️ | You don't need to ask for permission to edit this page. Hit that "[edit](/dreamer/boxtron/wiki/Compatibility-reports-%28Steam%29/_edit)" button!
+|--- |---
+
+
 Place for compatibility reports until better solution will be found.
 
 List is sorted by game's App ID, use CTRL+F to search for a specific title.
