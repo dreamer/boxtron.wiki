@@ -94,3 +94,5 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [765910](https://store.steampowered.com/app/765910/) | Leisure Suit Larry 6: Shape Up Or Slip Out | Platinum | 0.74-3 | Testing VGA version (Betas -> vgaversion branch). Fedora 30 --dreamer_
 | [768480](https://store.steampowered.com/app/768480/) | Chamber of the Sci-Mutant Priestess (aka Kult) | Platinum | 0.74-3 | Fedora 30 -- dreamer_
 | [814610](https://store.steampowered.com/app/814610/) | Last Rites | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
+| [901147](https://store.steampowered.com/app/901147/) | Earthworm Jim | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
+
