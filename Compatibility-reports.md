@@ -95,4 +95,5 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [768480](https://store.steampowered.com/app/768480/) | Chamber of the Sci-Mutant Priestess (aka Kult) | Platinum | 0.74-3 | Fedora 30 -- dreamer_
 | [814610](https://store.steampowered.com/app/814610/) | Last Rites | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
 | [901147](https://store.steampowered.com/app/901147/) | Earthworm Jim | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
+| [38490](https://store.steampowered.com/app/38490/) | Earthworm Jim 2 | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
 
