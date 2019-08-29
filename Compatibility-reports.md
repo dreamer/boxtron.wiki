@@ -97,4 +97,5 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [901147](https://store.steampowered.com/app/901147/) | Earthworm Jim | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
 | [38490](https://store.steampowered.com/app/38490/) | Earthworm Jim 2 | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
 | [814640](https://store.steampowered.com/app/814640/) | Sleepwalker | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
+| [814600](https://store.steampowered.com/app/814600/) | Tunnel B1 | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
 
