@@ -40,6 +40,7 @@ Defaults to: `timidity`
 
 - `screen <num>`, where `<num>` is the number of the display you want to use. Run `$ xrandr --listmonitors` to learn what numbers you can use. You can override value for specific game with [`BOXTRON_SCREEN`](Configuration#environment-and-configuration-variables). Defaults to `screen 0`, which is your primary display.
 - `desktop` The whole desktop area will be used (all displays) with the game centred, the native resolution of your displays will be preserved. This is a fallback value in case screen detection won't work.
+- `disabled` DOSBox will start in windowed mode.
 
 #### dosbox.scaler
 
