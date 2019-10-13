@@ -46,6 +46,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Platinum | 0.74-3 | boxtron 0.4.0 Arch Linux -- MicrosoftTakeover
 | [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Bronze | 0.74-3 | Works too fast; tested with boxtron 0.4.3 -- dreamer_
 | [292390](https://store.steampowered.com/app/292390/) | Realms of the Haunting | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [299030](https://store.steampowered.com/app/299030/) | Blood: One Unit Whole Blood | Gold | 0.74-3 | Added "[dosbox] memsize=64" to Boxtron user .conf file. And changed "BlasterInterrupt" to 7 in BLOOD.CFG to fix not starting issue. Ubuntu 18.04
 | [306350](https://store.steampowered.com/app/306350/) | Slipstream 5000 | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [308000](https://store.steampowered.com/app/308000/) | Gold Rush! Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [327400](https://store.steampowered.com/app/327400/) | Sid Meier's Colonization (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
