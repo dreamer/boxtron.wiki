@@ -47,10 +47,10 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [286790](https://store.steampowered.com/app/286790/) | Falcon A.T. | Bronze | 0.74-3 | Works too fast; tested with boxtron 0.4.3 -- dreamer_
 | [292390](https://store.steampowered.com/app/292390/) | Realms of the Haunting | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [299030](https://store.steampowered.com/app/299030/) | Blood: One Unit Whole Blood | Gold | 0.74-4 | Added "[dosbox] memsize=64" to Boxtron user .conf file. And changed "BlasterInterrupt" to 7 in BLOOD.CFG to fix not starting issue. Ubuntu 18.04
-| [302334](https://store.steampowered.com/app/302334/) | Tex Murphy: Mean Streets | Platinum | 0.74-3 | LinuxMint 19.3 -- Arrowgent
-| [302344](https://store.steampowered.com/app/302344/) | Tex Murphy: Martian Memorandum | Platinum | 0.74-3 | LinuxMint 19.3 -- Arrowgent
-| [302354](https://store.steampowered.com/app/302354/) | Tex Murphy: Under a Killing Moon | Platinum | 0.74-3 | LinuxMint 19.3 -- Arrowgent
-| [302364](https://store.steampowered.com/app/302364/) | Tex Murphy: The Pandora Directive | Platinum | 0.74-3 | LinuxMint 19.3 -- Arrowgent
+| [302334](https://store.steampowered.com/app/302334/) | Tex Murphy: Mean Streets | Platinum | 0.74-5 | LinuxMint 19.3 -- Arrowgent
+| [302344](https://store.steampowered.com/app/302344/) | Tex Murphy: Martian Memorandum | Platinum | 0.74-5 | LinuxMint 19.3 -- Arrowgent
+| [302354](https://store.steampowered.com/app/302354/) | Tex Murphy: Under a Killing Moon | Platinum | 0.74-5 | LinuxMint 19.3 -- Arrowgent
+| [302364](https://store.steampowered.com/app/302364/) | Tex Murphy: The Pandora Directive | Platinum | 0.74-5 | LinuxMint 19.3 -- Arrowgent
 | [306350](https://store.steampowered.com/app/306350/) | Slipstream 5000 | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [308000](https://store.steampowered.com/app/308000/) | Gold Rush! Classic | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
 | [327400](https://store.steampowered.com/app/327400/) | Sid Meier's Colonization (Classic) | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
