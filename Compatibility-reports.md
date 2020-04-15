@@ -31,6 +31,7 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [9180](https://store.steampowered.com/app/9180/) | Commander Keen | Platinum | 0.74-2 | Every game seemed to work perfect, Fedora 29 -- dreamer_
 | [32400](https://store.steampowered.com/app/32400/) | STAR WARS™ - Dark Forces | Platinum | 0.74-2 | With MIDI turned on and soundfont "Timbres of Heaven" dosbox crashes when playing 5th level (when using elevator); just use different font, Fedora 30 -- dreamer_
 | [38400](https://store.steampowered.com/app/38400/) | Fallout: A Post Nuclear Role Playing Game | Platinum | 0.74-3 | Overlay is not working due to Steam having it forcefully disabled, Arch Linux -- Faalagorn
+| [38490](https://store.steampowered.com/app/38490/) | Earthworm Jim 2 | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Gold | 0.74-2 | Lock mouse with ctrl-F10 in window mode -- dreamer_
 | [70640](https://store.steampowered.com/app/70640/) | Worms | Platinum | 0.74-2 | Arch Linux -- MicrosoftTakeover
 | [204630](https://store.steampowered.com/app/204630/) | Retro City Rampage™ DX | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
@@ -95,13 +96,11 @@ Use the same rating as WineDB/ProtonDB: Platinum, Gold, Silver, Bronze, Garbage
 | [733760](https://store.steampowered.com/app/733760/) | Megarace 2 | Gold | 0.74-2 | Racing with mouse works ok, racing with keyboard triggers a bug in dosbox after few seconds; use dosbox-x if you want to use keyboard -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-2 | **(Free to play)** -- dreamer_
 | [738470](https://store.steampowered.com/app/738470/) | God Of Thunder | Platinum | 0.74-3 | Arch Linux -- MicrosoftTakeover
+| [763970](https://store.steampowered.com/app/763970/) | Leisure Suit Larry 1 - In the Land of the Lounge Lizards | Platinum | 0.74-2 | Ubuntu 19.10 -- StoneyFish
 | [765890](https://store.steampowered.com/app/765890/) | Leisure Suit Larry 7: Love for Sail | Platinum | 0.74-3 | Fedora 30 -- dreamer_
 | [765910](https://store.steampowered.com/app/765910/) | Leisure Suit Larry 6: Shape Up Or Slip Out | Platinum | 0.74-3 | Testing VGA version (Betas -> vgaversion branch). Fedora 30 --dreamer_
 | [768480](https://store.steampowered.com/app/768480/) | Chamber of the Sci-Mutant Priestess (aka Kult) | Platinum | 0.74-3 | Fedora 30 -- dreamer_
-| [814610](https://store.steampowered.com/app/814610/) | Last Rites | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
-| [901147](https://store.steampowered.com/app/901147/) | Earthworm Jim | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
-| [38490](https://store.steampowered.com/app/38490/) | Earthworm Jim 2 | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
-| [814640](https://store.steampowered.com/app/814640/) | Sleepwalker | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
 | [814600](https://store.steampowered.com/app/814600/) | Tunnel B1 | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
-| [763970](https://store.steampowered.com/app/763970/) | Leisure Suit Larry 1 - In the Land of the Lounge Lizards | Platinum | 0.74-2 | Ubuntu 19.10 -- StoneyFish
-
+| [814610](https://store.steampowered.com/app/814610/) | Last Rites | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
+| [814640](https://store.steampowered.com/app/814640/) | Sleepwalker | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
+| [901147](https://store.steampowered.com/app/901147/) | Earthworm Jim | Platinum | 0.74-2 | Ubuntu 19.04 -- StoneyFish
