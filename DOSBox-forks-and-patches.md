@@ -18,15 +18,16 @@ https://sourceforge.net/p/dosbox/code-0/HEAD/tree/
 
 ## DOSBox-X
 
+http://dosbox-x.com/
+
 https://github.com/joncampbell123/dosbox-x
 
-* fork focusing on preservation of Demo scene
+* aims to be a complete and accurate DOS emulator
 * active development
 * lots of improvements compared to Vanilla
 * allows for changing options in runtime
-* good for tweaking, weird for playing
-* changes upstream shortcuts (e.g. f12-f to leave fullscreen)
-* problems with MIDI support
+* support for DOS applications including Windows 3.x/9x
+* changes upstream shortcuts (e.g. f11/f12-f to leave fullscreen)
 * has a snap package
 
 ## DOSBox Enhanced Community Edition
