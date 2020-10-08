@@ -18,7 +18,7 @@ https://sourceforge.net/p/dosbox/code-0/HEAD/tree/
 
 ## DOSBox-X
 
-http://dosbox-x.com/
+https://dosbox-x.com/
 
 https://github.com/joncampbell123/dosbox-x
 
@@ -28,7 +28,7 @@ https://github.com/joncampbell123/dosbox-x
 * allows for changing options in runtime
 * support for DOS applications including Windows 3.x/9x
 * changes upstream shortcuts (e.g. f11/f12-f to leave fullscreen)
-* has a snap package
+* has a Flatpak and snap package
 
 ## DOSBox Enhanced Community Edition
 
